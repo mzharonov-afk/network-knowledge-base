@@ -15,11 +15,12 @@
 Откройте `index.html` в браузере. При желании используйте Live Server в Visual Studio Code.
 
 ## Публикация на GitHub Pages
-1. Создайте публичный репозиторий и загрузите все файлы.
-2. Откройте Settings → Pages.
-3. В Build and deployment выберите GitHub Actions.
-4. Workflow `.github/workflows/deploy.yml` опубликует сайт.
-5. Ссылка появится в настройках Pages после завершения публикации.
+
+Сайт опубликован с помощью GitHub Pages.
+
+- Источник публикации: ветка `main`.
+- Папка публикации: `/ (root)`.
+- Адрес сайта: https://mzharonov-afk.github.io/network-knowledge-base/
 
 ## Источник
 https://protocol-explorer-alpha.vercel.app/
